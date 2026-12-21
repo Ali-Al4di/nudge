@@ -12,7 +12,7 @@ Nudge is a lightweight, Android-first app for reminders about anything the user 
 
 ## Scheduling and persistence
 - Save reminder text, interval, enabled state, and schedule anchor locally on the device; no account or network is required for the reminder feature.
-- On Android, enabled reminders use repeating local notifications and require OS notification permission. Users can disable a reminder from within the app.
+- On Android, enabled reminders use repeating local notifications on a high-importance channel with the device's default notification sound and vibration; OS notification permission is required. Users can disable a reminder from within the app.
 - Previewing the project in a web browser can show and edit the reminder list, but is not a substitute for verifying native Android notifications.
 - Do not present medical advice, prescription interpretation, or medication-specific language as core product behavior.
 

@@ -3,7 +3,7 @@
 ## Architecture
 - **Client:** the existing Expo Router / React Native / TypeScript mobile starter, with its single home tab retained and its tab bar hidden for a focused, one-screen experience.
 - **State:** local reminder records persisted with the already-installed `@react-native-async-storage/async-storage` package. No server/API or database is used by the reminder feature.
-- **Notifications:** `expo-notifications` schedules a repeating time-interval notification for each enabled reminder on native platforms. Notification permission is requested as the user creates or enables a reminder; turning a reminder off cancels its scheduled notification.
+- **Notifications:** `expo-notifications` schedules a repeating time-interval notification for each enabled reminder on native platforms. Android uses a high-importance, versioned channel with default sound and vibration; notification permission is requested as the user creates or enables a reminder. Turning a reminder off cancels its scheduled notification.
 - **Data:** each record includes a generated id, free-form text, interval in seconds, enabled state, creation/schedule anchor, and the optional native notification identifier.
 - **Preview:** Expo Web exercises the same UI and local saved state. Native local notification behavior must be tested in Expo Go or an Android build; a browser preview cannot verify it.
 

@@ -3,7 +3,7 @@ import * as Notifications from "expo-notifications";
 
 import type { Reminder } from "@/lib/reminders";
 
-const REMINDER_CHANNEL_ID = "nudge-reminders";
+const REMINDER_CHANNEL_ID = "nudge-reminders-v2";
 
 export async function requestReminderPermission(): Promise<boolean> {
   if (Platform.OS === "web") return false;
@@ -13,6 +13,7 @@ export async function requestReminderPermission(): Promise<boolean> {
       name: "Nudge reminders",
       description: "Repeat reminders you have created in Nudge.",
       importance: Notifications.AndroidImportance.HIGH,
+      sound: "default",
       vibrationPattern: [0, 220, 140, 220],
       lightColor: "#146B66",
     });
@@ -34,7 +35,7 @@ export async function scheduleReminderNotification(reminder: Reminder): Promise<
     content: {
       title: reminder.text,
       body: "A little nudge, right on time.",
-      sound: true,
+      sound: "default",
       data: { reminderId: reminder.id },
     },
     trigger: {

@@ -112,7 +112,7 @@ const config: ExpoConfig = {
       {
         icon: "./assets/images/notification-icon.png",
         color: "#146B66",
-        defaultChannel: "nudge-reminders",
+        defaultChannel: "nudge-reminders-v2",
       },
     ],
     [

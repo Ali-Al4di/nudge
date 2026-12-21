@@ -138,7 +138,7 @@ export default function HomeScreen() {
         draft.enabled = false;
         setNotice("Notifications are off. Allow them in Android settings, then switch this reminder on.");
       } else if (Platform.OS === "web") {
-        setNotice("Saved for preview. System notifications work in the Android app, not this browser preview.");
+        setNotice("Saved for preview only. Browser preview cannot play alerts; install the Android app and allow notifications.");
       }
       if (notificationId) draft.notificationId = notificationId;
       await persist([draft, ...reminders]);
@@ -431,7 +431,7 @@ export default function HomeScreen() {
           {Platform.OS === "web" && (
             <View style={styles.previewNote}>
               <Ionicons name="phone-portrait-outline" size={16} color={COLORS.teal} />
-              <Text style={styles.previewNoteText}>This browser preview saves your list. Android notifications arrive after you allow access in the app.</Text>
+              <Text style={styles.previewNoteText}>Browser preview cannot send alerts. Android notifications and sound require the installed app and notification permission.</Text>
             </View>
           )}
 
