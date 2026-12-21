@@ -19,6 +19,14 @@
 
 Write a reminder, choose how often it should repeat, and let Nudge keep it on your list. The interface is designed to feel clear and quiet: one quick setup flow, a glanceable next reminder, and simple controls for each item.
 
+## Interface preview
+
+<p align="center">
+  <img src="assets/screenshots/nudge-home.png" width="395" alt="Nudge home screen with a one-hour Stretch break reminder">
+</p>
+
+<p align="center"><sub>Example reminder shown in the browser preview.</sub></p>
+
 ## What it does
 
 - **Choose a rhythm:** presets for 30 minutes, 1, 2, 4, or 8 hours, and daily.
